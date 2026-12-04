@@ -1,0 +1,33 @@
+# Dependencies and generated build/test output.
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.vite/
+.vitest/
+.cache/
+
+# Local environment files and credentials. Keep .env.example as a template.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Local logs, editor/system files, scratch files and temporary review recordings.
+*.log
+*.tmp
+*.temp
+*.swp
+npm-debug.log*
+.DS_Store
+Thumbs.db
+artifacts/acceptance-review/
+
+# public/media and artifacts/screenshots are intentional V1 deliverables.
