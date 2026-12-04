@@ -111,8 +111,10 @@ Visual inspection found no blank canvas, unwanted blur or crop in the saved desk
 
 - This is only the mango transformation scene. The remaining cinematic scenes and any complete-site redesign are not part of V2.
 - The source is 720p with a visible Grok watermark and a finite 145-frame, six-second sequence. No detail beyond source resolution was created.
+- The typography and overall visual composition still need refinement. Some of the supporting text overlaps the separated mango pieces; this is an acknowledged presentation issue for a future iteration.
+- An initial white flash can appear while the first sequence frame is loading. Its cause has not been isolated and needs investigation; it is distinct from later frame-load fallback behavior.
 - On a sufficiently fast scroll or constrained connection, the closest decoded frame can remain on screen briefly until the target loads. The canvas does not go blank, but frame readiness is still network-dependent.
-- Memory use and GPU/FPS have no physical-device readings. Lighthouse scores and initial-payload values are local laboratory measurements.
+- Physical-device performance and iOS Safari remain untested. Memory use and GPU/FPS have no physical-device readings. Lighthouse scores and initial-payload values are local laboratory measurements.
 - The local preview is `http://127.0.0.1:4173/v2/prototype`. Cloud environment status exposed port 22 only, so there is no shareable HTTP preview link. The website has not been deployed.
 - Product orders, payments and checkout remain demonstration behavior in V1; V2 adds none.
 

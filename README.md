@@ -68,7 +68,7 @@ The sequence generator reads `V2_Assets/Videos/01-mango-transformation.mp4` and 
 
 The pinned section uses Canvas with GSAP ScrollTrigger. Scroll progress selects a frame directly, so scrolling up reverses the displayed sequence and stopping scroll freezes it. A bounded cache loads nearby frames, and the closest decoded frame remains visible while the requested one loads. Reduced-motion preferences get static beginning and ending images without a pinned scroll section.
 
-V2 is limited to this single 145-frame source sequence. It does not use autoplay, MP4 seeking, scrub smoothing, Canvas-generated/interpolated frames or additional cinematic scenes. The source is 1280×720 and carries a visible Grok watermark. Larger desktop displays scale the 720p source. Browser test results and measured limitations are in [the V2 prototype report](docs/V2_PROTOTYPE_REPORT.md).
+V2 is limited to this single 145-frame source sequence. It does not use autoplay, MP4 seeking, scrub smoothing, Canvas-generated/interpolated frames or additional cinematic scenes. The source is 1280×720 and carries a visible Grok watermark. Larger desktop displays scale the 720p source. Typography and composition need refinement; some text overlaps the separated mango pieces, and an initial white loading flash needs investigation. Physical-device performance and iOS Safari remain untested. Browser test results and measured limitations are in [the V2 prototype report](docs/V2_PROTOTYPE_REPORT.md).
 
 To reproduce the screenshots and recordings after starting the local production preview on port 4173:
 
