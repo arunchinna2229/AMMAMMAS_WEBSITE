@@ -116,4 +116,8 @@ Visual inspection found no blank canvas, unwanted blur or crop in the saved desk
 - The local preview is `http://127.0.0.1:4173/v2/prototype`. Cloud environment status exposed port 22 only, so there is no shareable HTTP preview link. The website has not been deployed.
 - Product orders, payments and checkout remain demonstration behavior in V1; V2 adds none.
 
+## Recommendations for future cinematic scenes
+
+These are planning notes only; no additional scenes were started. Before expanding the sequence, obtain source footage at the target display resolution without a baked-in watermark, with a locked camera, consistent lighting and a clear first and final frame. Keep each scene's aspect ratio and background composition consistent with its surrounding sections. Benchmark representative frames at multiple WebP qualities on desktop and mobile, then test rapid direction changes and memory use on physical low- and mid-range phones before choosing sequence lengths or concurrency limits. Add scenes one at a time so their media, interaction and performance can be reviewed independently.
+
 No PR was created for V2. The V2 branch and its local review archive are left for the user's approval; nothing was pushed, merged or deployed.
