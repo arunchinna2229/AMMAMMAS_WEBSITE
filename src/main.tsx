@@ -1,10 +1,53 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import App from './App'
-import './styles.css'
+import { lazy, Suspense } from 'react'
+import { publicAsset } from './assets'
+
+const App = lazy(() => import('./App'))
+const V2Prototype = lazy(() => import('./v2/Prototype'))
+const base = import.meta.env.BASE_URL
+const relativePath = window.location.pathname.startsWith(base)
+  ? `/${window.location.pathname.slice(base.length)}`
+  : window.location.pathname
+const isV2Prototype = relativePath.replace(/\/+$/, '') === '/v2/prototype'
+if (isV2Prototype) {
+  document.documentElement.style.scrollBehavior = 'auto'
+  document.body.classList.add('v2-route-body')
+  document.body.style.margin = '0'
+  document.body.style.minWidth = '320px'
+  document.body.style.backgroundColor = '#7b1f0e'
+}
+
+function addImagePreload(href: string, media?: string, imageSrcset?: string, imageSizes?: string) {
+  const link = document.createElement('link')
+  link.rel = 'preload'
+  link.as = 'image'
+  link.href = href
+  link.fetchPriority = 'high'
+  if (media) link.media = media
+  if (imageSrcset) link.setAttribute('imagesrcset', imageSrcset)
+  if (imageSizes) link.setAttribute('imagesizes', imageSizes)
+  document.head.append(link)
+}
+
+if (isV2Prototype) {
+  addImagePreload(publicAsset('v2/mango-transform/mobile/frame-0000.webp'), '(max-width: 700px)')
+  addImagePreload(publicAsset('v2/mango-transform/desktop/frame-0000.webp'), '(min-width: 701px)')
+} else {
+  const imagePath = 'media/06-product-reveal.webp'
+  const stem = publicAsset('media/06-product-reveal')
+  addImagePreload(
+    publicAsset(imagePath),
+    undefined,
+    `${stem}-400.webp 400w, ${stem}-800.webp 800w, ${publicAsset(imagePath)} 1670w`,
+    '(max-width: 760px) calc(100vw - 44px), 55vw',
+  )
+}
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <App />
+    {isV2Prototype
+      ? <Suspense fallback={<div className="v2-route-loading" aria-label="Loading prototype" style={{ minHeight: '100svh', background: '#7b1f0e' }} />}><V2Prototype /></Suspense>
+      : <Suspense fallback={null}><App /></Suspense>}
   </React.StrictMode>,
 )

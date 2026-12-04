@@ -5,7 +5,7 @@ const shots = 'artifacts/screenshots'
 
 test.beforeEach(async ({ page }) => {
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: /A Jar Full of Memories/i })).toBeVisible()
+  await expect(page.locator('#hero-title')).toBeVisible()
 })
 
 test('captures the designed desktop sections and mobile experience', async ({ page }) => {
@@ -111,27 +111,34 @@ test('assets decode and every requested viewport stays inside the layout', async
   }
 })
 
-test('hero preload follows the responsive desktop and phone candidates', async ({ page }) => {
+test('hero preload follows the responsive desktop and phone candidates', async ({ browser }) => {
   const productImageRequests: string[] = []
-  page.on('request', (request) => {
+  const desktopContext = await browser.newContext({ viewport: { width: 1440, height: 900 } })
+  const desktopPage = await desktopContext.newPage()
+  desktopPage.on('request', (request) => {
     if (request.url().includes('06-product-reveal')) productImageRequests.push(new URL(request.url()).pathname)
   })
 
-  await page.setViewportSize({ width: 1440, height: 900 })
-  await page.goto('/')
-  const desktopHero = page.locator('.hero-art img')
+  await desktopPage.goto('/')
+  const desktopHero = desktopPage.locator('.hero-art img')
   await desktopHero.evaluate((node) => (node as HTMLImageElement).decode())
   expect(new URL(await desktopHero.evaluate((node) => (node as HTMLImageElement).currentSrc)).pathname).toContain('06-product-reveal-800.webp')
   expect(productImageRequests).toContain('/media/06-product-reveal-800.webp')
   expect(productImageRequests).not.toContain('/media/06-product-reveal.webp')
+  await desktopContext.close()
 
-  await page.setViewportSize({ width: 390, height: 844 })
-  await page.goto('/')
-  const phoneHero = page.locator('.hero-art img')
+  const mobileContext = await browser.newContext({ viewport: { width: 390, height: 844 } })
+  const mobilePage = await mobileContext.newPage()
+  mobilePage.on('request', (request) => {
+    if (request.url().includes('06-product-reveal')) productImageRequests.push(new URL(request.url()).pathname)
+  })
+  await mobilePage.goto('/')
+  const phoneHero = mobilePage.locator('.hero-art img')
   await phoneHero.evaluate((node) => (node as HTMLImageElement).decode())
   expect(new URL(await phoneHero.evaluate((node) => (node as HTMLImageElement).currentSrc)).pathname).toContain('06-product-reveal-400.webp')
   expect(productImageRequests).toContain('/media/06-product-reveal-400.webp')
   expect(productImageRequests).not.toContain('/media/06-product-reveal.webp')
+  await mobileContext.close()
 })
 
 test('essential assets load without browser errors', async ({ page }) => {

@@ -29,5 +29,6 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 artifacts/acceptance-review/
+artifacts/v2-prototype/*.zip
 
 # public/media and artifacts/screenshots are intentional V1 deliverables.

@@ -1,3 +1,4 @@
+import './styles.css'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import type { KeyboardEvent, MouseEvent } from 'react'
 import { ArrowDown, ArrowRight, Check, ChevronDown, Minus, Plus, ShoppingBag, X } from 'lucide-react'
@@ -171,6 +172,7 @@ function App() {
         <a href="#home" className="header-logo" aria-label="AMMAMMA'S home" onClick={navigate}><BrandMark /></a>
         <nav className="desktop-nav" aria-label="Main navigation">
           <a href="#home" onClick={navigate}>Home</a><a href="#story" onClick={navigate}>Our Story</a><a href="#making" onClick={navigate}>The Making</a><a href="#shop" onClick={navigate}>Shop</a>
+          {import.meta.env.DEV && <a className="v1-prototype-link" href={publicAsset('v2/prototype')}>V2 prototype</a>}
         </nav>
         <div className="header-actions">
           <button className="cart-trigger" type="button" onClick={openCart} aria-label={`Open shopping bag, ${totalCount} items`} ref={cartButtonRef}>
@@ -182,6 +184,7 @@ function App() {
         </div>
         {menuOpen && <nav className="mobile-menu" id="mobile-navigation" aria-label="Mobile navigation" onKeyDown={onMenuKeyDown}>
           <a href="#home" onClick={navigate}>Home</a><a href="#story" onClick={navigate}>Our Story</a><a href="#making" onClick={navigate}>The Making</a><a href="#shop" onClick={navigate}>Shop</a>
+          {import.meta.env.DEV && <a href={publicAsset('v2/prototype')} onClick={navigate}>V2 prototype</a>}
         </nav>}
       </header>
 

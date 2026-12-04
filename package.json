@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "media:optimize": "node scripts/optimize-media.mjs",
+    "media:v2:frames": "node scripts/optimize-v2-frames.mjs",
+    "capture:v2": "node scripts/capture-v2-artifacts.mjs",
+    "record:v2": "node scripts/record-v2-experience.mjs",
     "dev": "npm run media:optimize && vite --host 0.0.0.0",
     "build": "npm run media:optimize && tsc -b && vite build",
     "preview": "vite preview --host 0.0.0.0",
@@ -12,6 +15,8 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@fontsource/dm-sans": "^5.3.0",
+    "@fontsource/playfair-display": "^5.3.0",
     "gsap": "^3.14.2",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
@@ -20,9 +25,9 @@
   "devDependencies": {
     "@playwright/test": "^1.49.1",
     "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.10.2",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@types/node": "^22.10.2",
     "@vitejs/plugin-react": "^4.3.4",
     "tailwindcss": "^4.0.0",
     "typescript": "~5.7.2",

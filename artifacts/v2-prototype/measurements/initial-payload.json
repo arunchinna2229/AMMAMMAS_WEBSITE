@@ -1,0 +1,334 @@
+{
+  "desktop": {
+    "viewport": "1440×900",
+    "url": "http://127.0.0.1:4173/v2/prototype",
+    "measuredAfter": "The first frame was drawn and nearby queued frame requests settled for 1.4 seconds.",
+    "method": "Local production preview response body sizes; HTTP headers and transport overhead excluded.",
+    "responseCount": 25,
+    "totalResponseBodyBytes": 746607,
+    "firstSequenceFrameBytes": 259478,
+    "htmlBytes": 977,
+    "javascriptBytes": 362865,
+    "stylesheetBytes": 10779,
+    "fontBytes": 86388,
+    "otherMediaBytes": 26120,
+    "resourceList": [
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6gsc5GCA.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 218536
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/animations-DdEiTQuA.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 70895
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/ScrollTrigger-C8vQSDbh.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 44066
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0000.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 24616
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0004.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 24566
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0008.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 24430
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0007.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 23842
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0010.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 23778
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0002.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 23482
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0006.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 23210
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0001.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 23008
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0009.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 22962
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0003.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 22934
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/desktop/frame-0005.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 22650
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/playfair-display-latin-400-italic-LeeEXsx5.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 21884
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/playfair-display-latin-400-normal-CFtfchNt.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 21856
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/Prototype-DmdmOcPb.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 17279
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/dm-sans-latin-500-normal-B9HHJjqV.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 14304
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 14200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/dm-sans-latin-600-normal-Aqo67rzb.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 14144
+      },
+      {
+        "url": "http://127.0.0.1:4173/media/logo-400.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 13060
+      },
+      {
+        "url": "http://127.0.0.1:4173/media/logo-400.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 13060
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/icons-BIcs5Cfw.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 12089
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/Prototype-BUQyDBm8.css",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": 10779
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/prototype",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 977
+      }
+    ]
+  },
+  "mobile": {
+    "viewport": "390×844",
+    "url": "http://127.0.0.1:4173/v2/prototype",
+    "measuredAfter": "The first frame was drawn and nearby queued frame requests settled for 1.4 seconds.",
+    "method": "Local production preview response body sizes; HTTP headers and transport overhead excluded.",
+    "responseCount": 25,
+    "totalResponseBodyBytes": 656259,
+    "firstSequenceFrameBytes": 169130,
+    "htmlBytes": 977,
+    "javascriptBytes": 362865,
+    "stylesheetBytes": 10779,
+    "fontBytes": 86388,
+    "otherMediaBytes": 26120,
+    "resourceList": [
+      {
+        "url": "http://127.0.0.1:4173/assets/index-6gsc5GCA.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 218536
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/animations-DdEiTQuA.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 70895
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/ScrollTrigger-C8vQSDbh.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 44066
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/playfair-display-latin-400-italic-LeeEXsx5.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 21884
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/playfair-display-latin-400-normal-CFtfchNt.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 21856
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/Prototype-DmdmOcPb.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 17279
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0008.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15744
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0006.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15590
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0009.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15554
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0010.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15552
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0004.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15506
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0000.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15370
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0007.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15296
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0002.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15248
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0005.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15174
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0003.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 15154
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/mango-transform/mobile/frame-0001.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 14942
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/dm-sans-latin-500-normal-B9HHJjqV.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 14304
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 14200
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/dm-sans-latin-600-normal-Aqo67rzb.woff2",
+        "contentType": "font/woff2",
+        "status": 200,
+        "bytes": 14144
+      },
+      {
+        "url": "http://127.0.0.1:4173/media/logo-400.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 13060
+      },
+      {
+        "url": "http://127.0.0.1:4173/media/logo-400.webp",
+        "contentType": "image/webp",
+        "status": 200,
+        "bytes": 13060
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/icons-BIcs5Cfw.js",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": 12089
+      },
+      {
+        "url": "http://127.0.0.1:4173/assets/Prototype-BUQyDBm8.css",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": 10779
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/prototype",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 977
+      }
+    ]
+  }
+}

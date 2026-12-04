@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "generatedWith": "npm run media:v2:frames",
+  "source": {
+    "path": "V2_Assets/Videos/01-mango-transformation.mp4",
+    "sha256": "217442477fb92e8add8bb625fd4f3ba3d996cf5bdda0a82a0bdb9f5aff544ab2",
+    "width": 1280,
+    "height": 720,
+    "durationSeconds": 6.041667,
+    "frameRate": {
+      "numerator": 24,
+      "denominator": 1,
+      "value": 24
+    },
+    "frameCount": 145
+  },
+  "sequence": {
+    "framePattern": "frame-%04d.webp",
+    "indexBase": 0,
+    "extraction": "FFmpeg passthrough frame extraction; no interpolation or frame-rate conversion",
+    "variants": {
+      "desktop": {
+        "directory": "v2/mango-transform/desktop",
+        "width": 1280,
+        "height": 720,
+        "quality": 84,
+        "encoder": "FFmpeg libwebp, compression level 6",
+        "framePattern": "frame-%04d.webp",
+        "frameCount": 145,
+        "totalBytes": 4664030,
+        "averageFrameBytes": 32166,
+        "largestFrameBytes": 42290,
+        "firstFramePath": "v2/mango-transform/desktop/frame-0000.webp",
+        "finalFramePath": "v2/mango-transform/desktop/frame-0144.webp"
+      },
+      "mobile": {
+        "directory": "v2/mango-transform/mobile",
+        "width": 960,
+        "height": 540,
+        "quality": 84,
+        "encoder": "FFmpeg libwebp, compression level 6",
+        "framePattern": "frame-%04d.webp",
+        "frameCount": 145,
+        "totalBytes": 3180132,
+        "averageFrameBytes": 21932,
+        "largestFrameBytes": 29056,
+        "firstFramePath": "v2/mango-transform/mobile/frame-0000.webp",
+        "finalFramePath": "v2/mango-transform/mobile/frame-0144.webp"
+      }
+    }
+  }
+}

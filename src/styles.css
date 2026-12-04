@@ -48,6 +48,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px soli
 
 .skip-link { position: fixed; z-index: 100; top: 12px; left: 12px; transform: translateY(-160%); padding: 12px 18px; color: white; background: var(--brown); }
 .skip-link:focus { transform: translateY(0); }
+.v2-route-loading { min-height: 100svh; background: #7b1f0e; }
 .site-header { position: sticky; z-index: 30; top: 0; display: flex; align-items: center; justify-content: space-between; height: 78px; padding: 0 var(--page-gutter); border-bottom: 1px solid rgba(48, 32, 24, .1); background: rgba(247, 235, 215, .95); transition: background .25s ease, box-shadow .25s ease; backdrop-filter: blur(12px); }
 .header-logo { display: flex; align-items: center; width: 176px; }
 .brand-mark { width: 100%; max-width: 176px; height: auto; object-fit: contain; }
@@ -56,6 +57,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px soli
 .desktop-nav a, .footer-links a { position: relative; color: #55463c; font-size: 12px; letter-spacing: .03em; transition: color .2s ease; }
 .desktop-nav a::after { position: absolute; right: 0; bottom: -7px; left: 0; height: 1px; background: var(--terracotta); content: ""; transform: scaleX(0); transform-origin: left; transition: transform .25s ease; }
 .desktop-nav a:hover { color: var(--terracotta); }
+.desktop-nav a.v1-prototype-link { color: var(--mango-green); font-weight: 700; }
 .desktop-nav a:hover::after { transform: scaleX(1); }
 .header-actions { display: flex; align-items: center; gap: 12px; }
 .cart-trigger { display: inline-flex; min-height: 44px; align-items: center; gap: 8px; padding: 0 0 0 12px; border: 0; background: none; cursor: pointer; font-size: 12px; }
