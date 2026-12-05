@@ -1,0 +1,60 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+
+<IfModule mod_mime.c>
+  AddType text/css .css
+  AddType text/javascript .js .mjs
+  AddType application/json .json
+  AddType image/svg+xml .svg
+  AddType image/webp .webp
+  AddType video/mp4 .mp4
+  AddType font/woff2 .woff2
+  AddType font/woff .woff
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Keep ACME HTTP validation available before the SSL certificate is active.
+  RewriteRule ^\.well-known/acme-challenge/ - [L]
+
+  # Restrict the HTTPS redirect to this subdomain's document root and hostname.
+  RewriteCond %{HTTP_HOST} ^ammammas\.aruntechsolutions\.com$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+  RewriteRule ^ https://ammammas.aruntechsolutions.com%{REQUEST_URI} [R=301,L,NE]
+
+  # Serve existing files and directories without rewriting them.
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Missing static resources stay 404 instead of returning the SPA document.
+  RewriteRule \.(?:html?|css|js|mjs|json|webp|mp4|woff2|png|jpe?g|svg|ico|txt)$ - [R=404,L,NC]
+
+  # React routes such as /v1, /v2, and /v2/prototype use the SPA entry point.
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+<IfModule mod_setenvif.c>
+  SetEnvIfNoCase Request_URI "^/assets/" v2_hashed_asset
+  SetEnvIfNoCase Request_URI "^/(media|v2/story|v2/mango-transform)/" v2_public_media
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+
+  <FilesMatch "^index\.html$">
+    Header always set Cache-Control "no-cache, no-store, must-revalidate"
+    Header always set Pragma "no-cache"
+    Header always set Expires "0"
+  </FilesMatch>
+
+  Header always set Cache-Control "public, max-age=31536000, immutable" env=v2_hashed_asset
+  Header always set Cache-Control "public, max-age=604800, stale-while-revalidate=86400" env=v2_public_media
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+
+<Files ".htaccess">
+  Require all denied
+</Files>

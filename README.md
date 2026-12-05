@@ -63,6 +63,8 @@ AMMAMMA’S V2 was accepted on 2026-12-05 as a completed experimental cinematic 
 
 Accepted limitations include 1280 × 720 source footage, visible “Grok” watermarks and color/composition discontinuities between generated clips. Mobile uses a center crop and some small text remains difficult to read. Desktop Lighthouse Performance scored 100; mobile scored 87, with a 3.613-second LCP. Physical-device performance, iOS Safari and dropped-frame telemetry were not tested. A keyboard focus-return assertion failed once, then passed in isolated and full reruns. The shopping recording does not clearly show a distinct checkout completion confirmation. Checkout remains a demonstration without real payments, inventory or order processing.
 
+The V2 footer credits DIGITAL ARUN and links the supplied WhatsApp contact. Shared-hosting package details and the subdomain upload guide are in [the hosting deployment report](docs/SHARED_HOSTING_DEPLOYMENT.md).
+
 Run npm run media:v2:story to regenerate the V2 posters and films after changing the source assets in V2_Assets. The command writes to public/v2/story and never changes the originals. Development and production builds run this command automatically, reusing outputs that are newer than their source files.
 
 The preserved scroll-frame prototype uses Canvas with GSAP ScrollTrigger. Scroll progress selects one of 145 extracted frames directly, so scrolling up reverses the sequence and stopping scroll freezes it. Reduced-motion preferences use a static beginning/end pair. Its source is 720p and includes a visible watermark. Prototype measurements and known limits are documented in the V2 prototype report.

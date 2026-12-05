@@ -2349,3 +2349,42 @@ body.drawer-open {
     display: none;
   }
 }
+
+.v2-portfolio-credit {
+  display: grid;
+  grid-column: 1 / -1;
+  justify-items: center;
+  gap: 6px;
+  padding: 20px 0 2px;
+  margin-top: 8px;
+  border-top: 1px solid rgba(255, 250, 239, .16);
+  color: rgba(255, 250, 239, .66);
+  text-align: center;
+}
+
+.v2-portfolio-credit p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.v2-portfolio-credit .v2-portfolio-credit-title {
+  color: rgba(255, 250, 239, .9);
+  font-size: 12px;
+  letter-spacing: .055em;
+}
+
+.v2-portfolio-credit-title strong {
+  color: #e6c271;
+  font-weight: 600;
+}
+
+.v2-portfolio-credit a {
+  color: #e6c271;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.v2-portfolio-credit a:hover {
+  color: #fffaf0;
+}

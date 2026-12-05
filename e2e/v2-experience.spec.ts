@@ -13,6 +13,16 @@ test('default, V2, retained V1 and prototype routes render their own pages', asy
   await expect(page.getByRole('heading', { name: /FRESHNESS, UNFOLDED/i })).toBeVisible()
 })
 
+test('portfolio footer shows the supplied credit and WhatsApp contact', async ({ page }) => {
+  await page.goto('/')
+  const footer = page.locator('.v2-portfolio-credit')
+  await expect(footer).toContainText('Designed & Developed by DIGITAL ARUN')
+  await expect(footer).toContainText('A cinematic e-commerce demonstration by Arun Tech Solutions.')
+  await expect(footer).toContainText('Want a website like this for your business?')
+  await expect(footer.getByRole('link', { name: 'Contact us.' })).toHaveAttribute('href', 'https://wa.me/9175696752552')
+  await expect(footer.getByRole('link', { name: '+91 7569672552' })).toHaveAttribute('href', 'https://wa.me/9175696752552')
+})
+
 test('six cinematic scenes follow the requested order and seek only from scroll position', async ({ page }) => {
   const order = [
     '02-crate-filling.mp4',

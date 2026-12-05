@@ -385,6 +385,12 @@ export default function V2Experience() {
           <a href={publicAsset('v2/prototype')}>Mango scroll prototype</a>
           <a href="#v2-main">Back to the top ↑</a>
         </div>
+        <div className="v2-portfolio-credit" aria-label="DIGITAL ARUN portfolio credit">
+          <p className="v2-portfolio-credit-title">Designed &amp; Developed by <strong>DIGITAL ARUN</strong></p>
+          <p>A cinematic e-commerce demonstration by Arun Tech Solutions.</p>
+          <p>Want a website like this for your business? <a href="https://wa.me/9175696752552">Contact us.</a></p>
+          <p>WhatsApp: <a href="https://wa.me/9175696752552">+91 7569672552</a></p>
+        </div>
       </footer>
 
       <div
