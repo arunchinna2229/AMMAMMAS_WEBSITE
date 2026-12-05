@@ -6,10 +6,11 @@
   "scripts": {
     "media:optimize": "node scripts/optimize-media.mjs",
     "media:v2:frames": "node scripts/optimize-v2-frames.mjs",
+    "media:v2:story": "node scripts/optimize-v2-story-media.mjs",
     "capture:v2": "node scripts/capture-v2-artifacts.mjs",
     "record:v2": "node scripts/record-v2-experience.mjs",
-    "dev": "npm run media:optimize && vite --host 0.0.0.0",
-    "build": "npm run media:optimize && tsc -b && vite build",
+    "dev": "npm run media:optimize && npm run media:v2:story && vite --host 0.0.0.0",
+    "build": "npm run media:optimize && npm run media:v2:story && tsc -b && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "test": "vitest run tests",
     "test:e2e": "playwright test"

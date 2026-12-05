@@ -4,7 +4,7 @@ import { mkdir } from 'node:fs/promises'
 const shots = 'artifacts/screenshots'
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/v1')
   await expect(page.locator('#hero-title')).toBeVisible()
 })
 
@@ -59,7 +59,7 @@ test('captures the designed desktop sections and mobile experience', async ({ pa
   await page.waitForFunction(() => window.scrollY === 0)
   await page.screenshot({ path: `${shots}/desktop-full.jpg`, type: 'jpeg', quality: 80, fullPage: true })
   await page.setViewportSize({ width: 390, height: 844 })
-  await page.goto('/')
+  await page.goto('/v1')
   await page.addStyleTag({ content: settleMotion })
   await page.locator('.hero-art img').evaluate((node) => (node as HTMLImageElement).decode())
   await page.screenshot({ path: `${shots}/mobile-hero.jpg`, type: 'jpeg', quality: 84 })
@@ -74,7 +74,7 @@ test('captures the designed desktop sections and mobile experience', async ({ pa
 })
 
 test('adds size-specific items, persists the cart, and demonstrates checkout', async ({ page }) => {
-  await page.goto('/#shop')
+  await page.goto('/v1#shop')
   await page.getByRole('button', { name: /1 kg/ }).click()
   await expect(page.getByRole('button', { name: /1 kg/ })).toHaveAttribute('aria-pressed', 'true')
   await page.getByRole('button', { name: 'Increase quantity' }).click()
@@ -119,7 +119,7 @@ test('hero preload follows the responsive desktop and phone candidates', async (
     if (request.url().includes('06-product-reveal')) productImageRequests.push(new URL(request.url()).pathname)
   })
 
-  await desktopPage.goto('/')
+  await desktopPage.goto('/v1')
   const desktopHero = desktopPage.locator('.hero-art img')
   await desktopHero.evaluate((node) => (node as HTMLImageElement).decode())
   expect(new URL(await desktopHero.evaluate((node) => (node as HTMLImageElement).currentSrc)).pathname).toContain('06-product-reveal-800.webp')
@@ -132,7 +132,7 @@ test('hero preload follows the responsive desktop and phone candidates', async (
   mobilePage.on('request', (request) => {
     if (request.url().includes('06-product-reveal')) productImageRequests.push(new URL(request.url()).pathname)
   })
-  await mobilePage.goto('/')
+  await mobilePage.goto('/v1')
   const phoneHero = mobilePage.locator('.hero-art img')
   await phoneHero.evaluate((node) => (node as HTMLImageElement).decode())
   expect(new URL(await phoneHero.evaluate((node) => (node as HTMLImageElement).currentSrc)).pathname).toContain('06-product-reveal-400.webp')
@@ -151,7 +151,7 @@ test('essential assets load without browser errors', async ({ page }) => {
     if (request.url().startsWith('http://127.0.0.1:4173/') && reason !== 'net::ERR_ABORTED') failedRequests.push(`${request.url()} (${reason})`)
   })
   await page.goto('about:blank')
-  await page.goto('/')
+  await page.goto('/v1')
   await page.waitForLoadState('networkidle')
   await expect(page.getByRole('heading', { name: /A Jar Full of Memories/i })).toBeVisible()
   expect(errors).toEqual([])
@@ -170,7 +170,7 @@ test('reduced motion and phone layouts retain the sharp still scenes', async ({ 
 
   await page.emulateMedia({ reducedMotion: 'no-preference' })
   await page.setViewportSize({ width: 390, height: 844 })
-  await page.goto('/')
+  await page.goto('/v1')
   const mobileScene = page.locator('#scene-1')
   await mobileScene.scrollIntoViewIfNeeded()
   await expect(mobileScene.locator('video')).toHaveCount(0)

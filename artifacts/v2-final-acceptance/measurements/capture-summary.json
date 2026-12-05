@@ -1,0 +1,80 @@
+{
+  "baseUrl": "http://127.0.0.1:4173",
+  "desktopConsoleErrors": [],
+  "mobileConsoleErrors": [],
+  "initialMedia": {
+    "viewport": "1440×900",
+    "windowFrom": "Fresh Chromium context on local production preview; network idle plus 1.2 s.",
+    "mediaResourceCount": 7,
+    "transferredMediaBytes": 208424,
+    "transferredPosterBytes": 207824,
+    "transferredVideoBytes": 600,
+    "resources": [
+      {
+        "url": "http://127.0.0.1:4173/v2/story/posters/03-crate-start.webp",
+        "transferBytes": 79890,
+        "encodedBodyBytes": 79590,
+        "decodedBodyBytes": 79590
+      },
+      {
+        "url": "http://127.0.0.1:4173/media/logo-400.webp",
+        "transferBytes": 13360,
+        "encodedBodyBytes": 13060,
+        "decodedBodyBytes": 13060
+      },
+      {
+        "url": "http://127.0.0.1:4173/media/logo-400.webp",
+        "transferBytes": 300,
+        "encodedBodyBytes": 13060,
+        "decodedBodyBytes": 13060
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/story/posters/05-floating-mangoes-start.webp",
+        "transferBytes": 82104,
+        "encodedBodyBytes": 81804,
+        "decodedBodyBytes": 81804
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/story/posters/01-mango-start.webp",
+        "transferBytes": 32170,
+        "encodedBodyBytes": 31870,
+        "decodedBodyBytes": 31870
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/story/videos/02-crate-filling.mp4",
+        "transferBytes": 300,
+        "encodedBodyBytes": 0,
+        "decodedBodyBytes": 0
+      },
+      {
+        "url": "http://127.0.0.1:4173/v2/story/videos/03-floating-mangoes.mp4",
+        "transferBytes": 300,
+        "encodedBodyBytes": 0,
+        "decodedBodyBytes": 0
+      }
+    ]
+  },
+  "recordings": [
+    {
+      "path": "/workspace/AMMAMMAS_WEBSITE/artifacts/v2-final-acceptance/recordings/desktop-cinematic-final.mp4",
+      "bytes": 14455601,
+      "durationSeconds": 147.666667,
+      "capturedFrames": 603,
+      "encodedFrames": 3544
+    },
+    {
+      "path": "/workspace/AMMAMMAS_WEBSITE/artifacts/v2-final-acceptance/recordings/mobile-cinematic-final.mp4",
+      "bytes": 5493452,
+      "durationSeconds": 123.333333,
+      "capturedFrames": 801,
+      "encodedFrames": 2960
+    },
+    {
+      "path": "/workspace/AMMAMMAS_WEBSITE/artifacts/v2-final-acceptance/recordings/shopping-checkout-final.mp4",
+      "bytes": 270061,
+      "durationSeconds": 6,
+      "capturedFrames": 46,
+      "encodedFrames": 144
+    }
+  ]
+}

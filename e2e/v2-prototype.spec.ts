@@ -169,7 +169,7 @@ test('14 subdirectory base path serves the prototype and its generated frames', 
 })
 
 test('15 existing V1 storefront and cart still work', async ({ page }) => {
-  await page.goto('/')
+  await page.goto('/v1')
   await expect(page.locator('#hero-title')).toBeVisible()
   await page.locator('#home').getByRole('link', { name: /Explore our Avakaya/i }).click()
   await page.getByRole('button', { name: /Add to bag/i }).click()
